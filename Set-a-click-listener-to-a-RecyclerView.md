@@ -64,3 +64,5 @@ Now I need set listener in my `QuestionsActivity`:
                         });
             rv_topics.setAdapter(adapter);
 ```
+
+Full Adapter file [here.](https://github.com/MargaritaOstrovskaia/Android---DMVMotorcycleTest/blob/master/DMVMotorcycleTest/app/src/main/java/com/ostrov/dmvmotorcycletest/RVTopicsAdapter.java)
